@@ -108,6 +108,7 @@ body::before {
   line-height: 1.05;
   background: linear-gradient(90deg, #a855f7 0%, #d946ef 48%, #fb7185 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
   margin-bottom: 1rem;
 }
