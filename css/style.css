@@ -214,14 +214,14 @@ body::before {
   line-height: 1.2;
 }
 
-/* Social Media */
-.social-row {
+/* Profile / Social Media Links */
+.profile-row {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
 
-.social-tile {
+.profile-tile {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -235,7 +235,7 @@ body::before {
   transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
 }
 
-.social-tile-btn {
+.profile-tile-btn {
   width: 100%;
   text-align: left;
   font-family: inherit;
@@ -245,13 +245,13 @@ body::before {
   cursor: pointer;
 }
 
-.social-tile:hover {
+.profile-tile:hover {
   background: rgba(21, 21, 32, 0.95);
   border-color: rgba(168, 85, 247, 0.35);
   transform: translateY(-2px);
 }
 
-.social-tile-left {
+.profile-tile-left {
   display: flex;
   align-items: center;
   gap: 0.85rem;
@@ -522,7 +522,7 @@ body::before {
 
 /* Responsive */
 @media (max-width: 860px) {
-  .social-row,
+  .profile-row,
   .community-grid,
   .partners-grid {
     grid-template-columns: 1fr;
