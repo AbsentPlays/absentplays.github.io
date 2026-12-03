@@ -1,32 +1,26 @@
 # Absentplays — Creator & Community Hub
 
-
-A lightweight, personal landing page and creator dashboard for **Absentplays**. Built as a single-page frontend application to display social links, active Discord server communities, and affiliated partnerships.
+A personal landing page and creator hub for **Absentplays**, showcasing social channels, Discord communities, and partners.
 
 > **Note**: This repository is intended strictly for personal use and maintenance.
-> 
-> 
 
 ---
 
 ## Overview & Features
 
-* **Cosmic Theme UI**: Features a custom space background gradient, a floating stars canvas effect, and responsive glassmorphism card layouts (`backdrop-filter`).
-* **Social Media Directory**: Direct access points for Twitter/X (`@absentplays`), Twitch (`absentplays`), and Discord profile details.
-* **Community Hub Cards**: Visual links to managed Discord servers:
-* **Absent Services**: Showcases Minecraft support, Discord assistance, and active projects.
-* **AbsentDiscordTemps**: Highlights free Discord templates and custom request services.
-* **Partner Integration**: Showcases active affiliate links and partnerships (such as Physgun).
-
+* **Dark Cosmic Hub UI**: Features a starfield backdrop, gradient hero typography, and responsive multi-column cards.
+* **Social Media Directory**: Quick links to Twitter/X (`@absentplays`) and Twitch (`absentplays`), plus one-click handle copying for Discord (`Absentplays`).
+* **Discord Communities**: Direct cards and invite links for:
+  * **Absent Services**: Limited Minecraft and Discord help, plus a project list.
+  * **AbsentDiscordTemps**: Free Discord templates and custom template requests.
+  * **Blueprint**: Custom scripts, bots, and server templates.
+* **Partners**: Features affiliate links for **Physgun** and **SparkedHost**.
+* **SEO & Metadata**: Includes Open Graph, Twitter Card, and JSON-LD structured data alongside `robots.txt` and `sitemap.xml`.
 
 ---
 
 ## Tech Stack
 
-* **HTML5**: Page structure and semantic layout.
-* **CSS3**: Layout styling utilizing Flexbox, CSS Grid, custom gradients, and animations.
-* **Font Awesome (v6.4.0)**: CDN-hosted icon suite for UI components.
-
-
-
----
+* **HTML5**: Semantic structure, metadata, and structured data.
+* **CSS3**: Responsive CSS Grid and Flexbox layouts with custom gradients and hover states.
+* **Font Awesome (v6.5.2)**: CDN-hosted brand and UI icons.
